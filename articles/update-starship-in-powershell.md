@@ -17,7 +17,7 @@ Starshipを初めて導入したときはバージョン0.51.0だったのです
 PowerShell以外ではHomebrewやaptでインストールしていたため半自動的に更新されていたのですが、PowerShellを確認したところバージョンが0.51.0で止まっていました。
 
 ![WSL2とPowerShellの比較画像](/images/update-starship-in-powershell/image01.png)
-*左WSL2・右PowerShell それぞれStarshipのバージョンを表示しています*
+*左WSL2・右PowerShell、それぞれStarshipのバージョンを表示しています*
 
 今回は手動でアップデートする方法を確認するとともに、PowerShellのStarshipもパッケージマネージャでの管理に乗り換えてみました。
 
